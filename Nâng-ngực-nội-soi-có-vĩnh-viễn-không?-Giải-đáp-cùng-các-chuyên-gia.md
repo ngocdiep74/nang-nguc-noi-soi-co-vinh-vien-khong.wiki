@@ -1,12 +1,14 @@
-[b]Câu hỏi tư vấn: [/b][b]“[/b]Xin chào bác sĩ! Em đang định đi phẫu thuật [b][url=http://ngomonghung.net/nang-nguc-noi-soi]nâng ngực nội soi[/url][/b], để ngực được đầy đặn hơn. Nhưng không biết nâng ngực  nội soi có hiệu quả dài lâu không? Hay là chỉ được mấy tháng thôi ạ?  Mong bác sĩ trả lời sớm giùm em, em cảm ơn bác sĩ nhiều” (Thùy Dương –  Bình Thuận).
+**Câu hỏi tư vấn**:“[/b]Xin chào bác sĩ! Em đang định đi phẫu thuật [nâng ngực nội soi](http://ngomonghung.net/nang-nguc-noi-soi), để ngực được đầy đặn hơn. Nhưng không biết nâng ngực  nội soi có hiệu quả dài lâu không? Hay là chỉ được mấy tháng thôi ạ?  Mong bác sĩ trả lời sớm giùm em, em cảm ơn bác sĩ nhiều” (Thùy Dương –  Bình Thuận).
 
-[b]Trả lời:[/b] Xin chào Thùy  Dương! Rất cảm ơn bạn đã tin tưởng và gửi thắc mắc của mình đến cho  chúng tôi. Với vấn đề nâng ngực nội soi có hiệu quả dài lâu không mà  quan tâm, chúng tôi xin chia sẻ đến bạn như sau:
+**Trả lời**:Xin chào Thùy  Dương! Rất cảm ơn bạn đã tin tưởng và gửi thắc mắc của mình đến cho  chúng tôi. Với vấn đề nâng ngực nội soi có hiệu quả dài lâu không mà  quan tâm, chúng tôi xin chia sẻ đến bạn như sau:
 
-[b]Nâng ngực nội soi có hiệu quả dài lâu không?[/b] 
+**Nâng ngực nội soi có hiệu quả dài lâu không?**
 
 Với sự phát triển của xã hội, ngoại hình  ngày càng được coi trọng. Ai cũng mong muốn được sở hữu vẻ ngoài xinh  đẹp quyến rũ. Đặc biệt, vòng 1 được biết đến là “điểm nhấn” quan trọng,  giúp các chị em trở nên hấp dẫn hơn. Nhưng không phải ai cũng có được  may mắn, để sở hữu “đôi gò bồng đảo” đầy đặn, căng tròn. Một số người có  “vùng núi đôi” nhỏ bé. Đã nhờ cậy đến dịch vụ phẫu thuật nâng ngực nội  soi. Để có thể sở hữu được bộ ngực hoàn hảo như mong ước.
 
-[img]http://ngomonghung.gallery/wp-content/uploads/nang-nguc/nang-nguc-noi-soi/khac-hang-selfie/hinh-selfie-nang-nguc-**Cùng các chuyên gia giải đáp thắc mắc đang được rất nhiều chị em quan tâm**===>> [nâng ngực nội soi an toàn](http://ngomonghung.net/nang-nguc-noi-soi-an-toan.html)]
+[img]http://ngomonghung.gallery/wp-content/uploads/nang-nguc/nang-nguc-noi-soi/khac-hang-selfie/hinh-selfie-nang-nguc-
+
+**Cùng các chuyên gia giải đáp thắc mắc đang được rất nhiều chị em quan tâm**===>> [nâng ngực nội soi an toàn](http://ngomonghung.net/nang-nguc-noi-soi-an-toan.html)
  
 Khi tiến hành phẫu thuật nâng ngực nội  soi, bác sĩ sẽ sử dụng thiết bị chuyên dụng, hỗ trợ việc đưa túi gel  nâng ngực vào bên trong. Giúp cho vị trí đặt miếng độn nâng ngực được  chuẩn xác đến từng milimet. Làm cho kích thước vòng 1 của các chị em  được hoàn hảo hơn. Có thể tự tin diện những bộ đồ quyến rũ, mà không còn  bị gọi là “người 2 lưng” nữa.
 
@@ -14,13 +16,13 @@ Còn vấn đề mà bạn đang quan tâm là  nâng ngực nội soi có hiệ
 
 +Địa chỉ mà bạn chọn để phẫu thuật có đủ trang thiết bị tiên tiến, hiện đại có thể phục vụ tốt cho ca phẫu thuật không?
 
-![](http://ngomonghung.gallery/wp-content/uploads/Bai-dich-vu-Xuan/nang-nguc-noi-soi/nang-nguc-noi-soi-14.jpg)
+![](http://ngomonghung.gallery/wp-content/uploads/nang-nguc/nang-nguc-noi-soi/khac-hang-selfie/hinh-selfie-nang-nguc-noi-soi-2.jpg)
 
 +Chất liệu túi gel mà bạn tiến hành nâng ngực nội soi có tốt và an toàn? Có hợp với cơ thể của bạn không?
 +Bác sĩ tiến hành nâng ngực nội soi cho bạn có trình độ như thế nào?
 +Sau phẫu thuật, bạn có chăm sóc theo đúng như hướng dẫn của bác sĩ hay không?
 
->>>>>>Cùng tham khảo [bảng giá nâng ngực nội soi](http://ngomonghung.net/bang-gia-nang-nguc-noi-soi.html]![](http://ngomonghung.net/wp-content/uploads/2018/04/uu-dai.gif[/img) mới được cập nhật để biết thêm chi tiết.
+>>>>>>Cùng tham khảo [bảng giá nâng ngực nội soi](http://ngomonghung.net/bang-gia-nang-nguc-noi-soi.html![](http://ngomonghung.net/wp-content/uploads/2018/04/uu-dai.gif[/img) mới được cập nhật để biết thêm chi tiết.
 
 **Địa chỉ uy tín, chất lượng để nâng ngực nội soi**
 
